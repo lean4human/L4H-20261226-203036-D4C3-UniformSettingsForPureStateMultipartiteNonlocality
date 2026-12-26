@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "较短菜单可重复设置补齐，反向限制任何分解仍保持归一与边缘相等。各方均为二时含三比特实例。",
+      "clause": "uniform-settings",
+      "conclusion": "给定剖面需同一个上界对所有真纠缠态有效，每个所得单份概率表都必须同时排除全部切分混合。",
+      "definitions": "有限设置标号与局域维数决定结果类型。隐藏变量选切分，两侧各自按边缘相等条件满足无信号。",
+      "dependencies": "第四页定理一只提供逐态存在。第二个量词的前移正是问题内容，不能由该定理直接得出。",
+      "hypotheses": "第三页原文要求各维数至少二，Lean 允许正维数。若某维为一，每个单位态均在该切分上分解，新增剖面自动成立。",
+      "nonvacuity": "每方维数至少二时取全零与全一向量等幅叠加，任一非空真切分的系数矩阵都有两个非零对角元。",
+      "quantifiers": "正整数上界在任意单位态之前存在，局域正交基在该态之后选择，因而只允许测量内容依赖态。",
+      "scope_and_credit": "Li、Scholin 和 Yukun Zhang 在第十页第三段提出原问题。Yu-Xuan Zhang 同版日期的独立预印本也提出计数问题。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "cd1d4d48b1bf3cd0ef5f1ae9377e8856467a8bf45a21f8a3aeee9d64b8c7559f",
+  "repository": "lean4human/L4H-20261226-203036-D4C3-UniformSettingsForPureStateMultipartiteNonlocality",
+  "reviewer_operation": "site-review-ohTDzjtoFhNnktF8HQFWr20AMMLYrb8KHXGovU2LSAw",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "量词从参与方数及维数剖面到统一正整数上界，再到每个真多方纠缠态和可随态变化的局域测量基。逐项核对单份 Born 关联和不可分解为无信号双局域混合这一判据。",
+  "source_digest": "b7af3392db305d5f0cdfd41df07c2eebced1190178d98b2064434a481dd430bd",
+  "target_id": "proposition"
+}

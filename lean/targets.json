@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "3cfff4c7f75f21aecbc8db7885f41253c71607dd016b45294952b8df611e6c2c",
-      "source": {
-        "revision": "ff6d8bf062f6da012658f3cd1601d269d976d88a",
-        "path": "README.md",
-        "sha256": "b7af3392db305d5f0cdfd41df07c2eebced1190178d98b2064434a481dd430bd",
-        "authors": [
-          "Xiang Li",
-          "Oscar Scholin",
-          "Yukun Zhang"
-        ],
-        "locator": "Section 5, PDF p. 10, uniform number of settings question",
-        "prior_credit": "Li, Scholin and Yukun Zhang posed the question in the cited edition. Yu-Xuan Zhang independently drew attention to the count in the fixed Zenodo revision. Gisin and Peres cover two parties, and Stachura, Makuta and Augusiak cover three qubits."
-      },
       "reading": {
         "en": {
           "statement": "For every finite local dimension profile with at least two parties, does there exist a finite bound, depending only on that profile, on the number of local rank-one projective measurement settings per party needed for a single copy of any genuinely multipartite entangled pure state to produce a correlation outside the nonsignaling bilocal set?",
@@ -37,7 +23,45 @@
           "title": "纯态真多方非局域性的统一测量设置数上界",
           "value": "判定在仅给定局域维数时，实验测量设置的数量能否统一有界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "A dimension-one party cannot support genuine entanglement. The empty genuinely entangled domain is therefore vacuous. There is no uniform witness strength or fixed measurement basis.",
+        "correspondence": {
+          "conclusion": "For every finite local dimension profile with at least two parties, does there exist a finite bound, depending only on that profile, on the number of local rank-one projective measurement settings per party needed for a single copy of any genuinely multipartite entangled pure state to produce a correlation outside the nonsignaling bilocal set?",
+          "correspondence": "The positive bound is chosen after the dimensions and before any state. For each state the bases are chosen after its entanglement hypothesis. Repeated settings pad an at-most-bound menu to the declared label count without changing model membership.",
+          "definitions": "A rank-one projective measurement is an orthonormal basis and its outcome labels index the basis vectors. The hidden variable selects a nonempty proper cut and two independent nonsignaling responses.",
+          "hypotheses": "The local Hilbert spaces are complex and finite dimensional. The state is a unit vector that is not a product across any nontrivial bipartition. On each hidden-variable term, the two blocks act independently and each has a nonsignaling response. The measurement bases may depend on the state.",
+          "reviewer": "site-review-ohTDzjtoFhNnktF8HQFWr20AMMLYrb8KHXGovU2LSAw",
+          "scope": "Section 5, PDF p. 10, uniform number of settings question",
+          "source_statement": "For every finite local dimension profile with at least two parties, does there exist a finite bound, depending only on that profile, on the number of local rank-one projective measurement settings per party needed for a single copy of any genuinely multipartite entangled pure state to produce a correlation outside the nonsignaling bilocal set?"
+        },
+        "dependencies": "Definitions and theorems in Section 2 bind the meaning of the Discussion question.",
+        "domains": "The local Hilbert spaces are complex and finite dimensional. The state is a unit vector that is not a product across any nontrivial bipartition. On each hidden-variable term, the two blocks act independently and each has a nonsignaling response. The measurement bases may depend on the state.",
+        "evidence": {
+          "audit_sha256": "61740b866416f9dafaa634f180f3bf2973c9fb048d81f7c8c59acc6d481e5435",
+          "owner_pull_request": 1,
+          "proposal_sha256": "cd1d4d48b1bf3cd0ef5f1ae9377e8856467a8bf45a21f8a3aeee9d64b8c7559f"
+        },
+        "nonvacuity": "In any local profile with dimension at least two at every site a two-term generalized GHZ vector is genuinely entangled.",
+        "preparer": "site-publication-ff6d8bf062f6da012658f3cd1601d269d976d88a",
+        "reviewer": "site-review-ohTDzjtoFhNnktF8HQFWr20AMMLYrb8KHXGovU2LSAw",
+        "source_sha256": "b7af3392db305d5f0cdfd41df07c2eebced1190178d98b2064434a481dd430bd",
+        "target_digest": "3cfff4c7f75f21aecbc8db7885f41253c71607dd016b45294952b8df611e6c2c"
+      },
+      "source": {
+        "authors": [
+          "Xiang Li",
+          "Oscar Scholin",
+          "Yukun Zhang"
+        ],
+        "locator": "Section 5, PDF p. 10, uniform number of settings question",
+        "path": "README.md",
+        "prior_credit": "Li, Scholin and Yukun Zhang posed the question in the cited edition. Yu-Xuan Zhang independently drew attention to the count in the fixed Zenodo revision. Gisin and Peres cover two parties, and Stachura, Makuta and Augusiak cover three qubits.",
+        "revision": "ff6d8bf062f6da012658f3cd1601d269d976d88a",
+        "sha256": "b7af3392db305d5f0cdfd41df07c2eebced1190178d98b2064434a481dd430bd"
+      },
+      "state": "ready",
+      "target_digest": "3cfff4c7f75f21aecbc8db7885f41253c71607dd016b45294952b8df611e6c2c"
     }
   }
 }
