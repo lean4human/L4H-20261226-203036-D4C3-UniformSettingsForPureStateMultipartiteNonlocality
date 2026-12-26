@@ -9,5 +9,35 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261226-203036-D4C3-UniformSettingsForPureStateMultipartiteNonlocality",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3cfff4c7f75f21aecbc8db7885f41253c71607dd016b45294952b8df611e6c2c",
+      "source": {
+        "revision": "ff6d8bf062f6da012658f3cd1601d269d976d88a",
+        "path": "README.md",
+        "sha256": "b7af3392db305d5f0cdfd41df07c2eebced1190178d98b2064434a481dd430bd",
+        "authors": [
+          "Xiang Li",
+          "Oscar Scholin",
+          "Yukun Zhang"
+        ],
+        "locator": "Section 5, PDF p. 10, uniform number of settings question",
+        "prior_credit": "Li, Scholin and Yukun Zhang posed the question in the cited edition. Yu-Xuan Zhang independently drew attention to the count in the fixed Zenodo revision. Gisin and Peres cover two parties, and Stachura, Makuta and Augusiak cover three qubits."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every finite local dimension profile with at least two parties, does there exist a finite bound, depending only on that profile, on the number of local rank-one projective measurement settings per party needed for a single copy of any genuinely multipartite entangled pure state to produce a correlation outside the nonsignaling bilocal set?",
+          "title": "Uniform setting count for pure-state multipartite nonlocality",
+          "value": "Decides whether the number of experimental settings can be made uniform when only the local dimensions are prescribed."
+        },
+        "zh": {
+          "statement": "对任一至少含两方的有限局域维数配置，是否存在仅依赖该配置的有限上界，使任意真多方纠缠纯态的一份拷贝，都能用每方不超过该上界的秩一投影测量设置，产生不属于无信号双局域集合的关联？",
+          "title": "纯态真多方非局域性的统一测量设置数上界",
+          "value": "判定在仅给定局域维数时，实验测量设置的数量能否统一有界。"
+        }
+      }
+    }
+  }
 }
